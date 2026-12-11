@@ -1,0 +1,139 @@
+:root {
+  --vino: #6d2433;
+  --rosa: #f4c6d0;
+  --crema: #fcf1e8;
+  --matcha: #8da86b;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background-color: var(--crema);
+  color: var(--vino);
+  margin: 0;
+}
+
+
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+  color: var(--vino);
+}
+
+#menu-principal {
+  background-color: var(--rosa);
+  border-bottom: 3px solid var(--vino);
+  padding: 0.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+.logo-menu {
+  height: 80px;
+  width: auto;
+}
+
+
+#menu-principal .nav-link {
+  color: var(--vino);
+  font-weight: 700;
+  margin: 0 0.25rem;
+}
+
+
+#menu-principal .nav-link:hover {
+  background-color: var(--vino);
+  color: var(--crema);
+  border-radius: 1rem;
+}
+
+.btn-kissa {
+  background-color: var(--vino);
+  color: var(--crema);
+  border: 2px solid var(--vino);
+  padding: 0.5rem 1.25rem;
+  border-radius: 2rem;
+}
+
+.btn-kissa:hover {
+  background-color: var(--matcha);
+  border-color: var(--matcha);
+  color: var(--vino);
+}
+
+
+.card {
+  margin-bottom: 1rem;
+  padding: 0.25rem;
+  border: 2px solid var(--rosa);
+  border-radius: 1rem;
+}
+
+
+.col-md-4:nth-child(2) .card {
+  border-color: var(--matcha);
+}
+
+
+.plato {
+  position: relative;
+}
+
+.etiqueta-nuevo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: var(--matcha);
+  color: var(--vino);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-weight: 700;
+}
+
+
+.plato img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.precio {
+  font-weight: 700;
+  color: var(--vino);
+}
+
+
+.tabla-kissa th {
+  background-color: var(--vino);
+  color: var(--crema);
+}
+
+
+.tabla-kissa tbody tr:nth-child(even) td {
+  background-color: var(--rosa);
+}
+
+.barra-lateral {
+  background-color: var(--rosa);
+  border: 2px solid var(--vino);
+  border-radius: 1rem;
+}
+
+
+.redes a {
+  color: var(--vino);
+}
+
+
+footer {
+  background-color: var(--vino);
+  color: var(--crema);
+}
+
+footer a {
+  color: var(--rosa);
+}
